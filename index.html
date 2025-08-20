@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Food Order</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Food Order Tracker</h1>
+      <input type="text" id="food-name" placeholder="Enter food name" />
+      <input type="number" id="quantity" placeholder="Enter quantity" />
+      <br>
+      <button onclick="addOrder()">Add Order</button>
+      <p id="order-message"></p>
+      <table id="orderList">
+        <thead>
+          <tr>
+            <th>Food Item</th>
+            <th>Quantity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
